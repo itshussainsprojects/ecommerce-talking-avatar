@@ -2,6 +2,39 @@
 
 Ayra is an in-store shopping guide that speaks its replies and can show relevant products. This is a source extract of the storefront integration from Hussain Ali's project, rather than a standalone copy of the shop.
 
+## What shoppers see
+
+Ayra gives shoppers a way to ask for a product in their own words instead of starting with category filters. The storefront keeps regular browsing and checkout available, so customers can switch between asking Ayra and using the page controls.
+
+### 1. Open Ask Ayra from the storefront
+
+The home page has an **Ask Ayra** button and a floating avatar launcher. Shoppers can type a request or use the microphone in a supported browser.
+
+![Storefront home with the Ask Ayra button and floating avatar launcher](docs/screenshots/storefront-home.png)
+
+### 2. Ask for a product and open a result
+
+A shopper could ask, “Show me laptops.” Ayra can reply aloud in English or Urdu and show suggested products. Shoppers can open a product page or keep browsing the catalog using the usual category and filter controls. The screenshot below shows the catalog with the launcher still available; it is not a recording of a chat response.
+
+![Product catalog with category filters and the Ayra launcher](docs/screenshots/product-catalog.png)
+
+### 3. Review the cart
+
+The original storefront provides a regular cart and order summary. In the avatar integration, supported actions can route shoppers to their cart or checkout; the screenshot shows where they review quantities and totals before continuing.
+
+![Shopping cart and order summary in the original storefront](docs/screenshots/shopping-cart.png)
+
+<details>
+<summary>See the avatar shown in the FYP presentation</summary>
+
+<img alt="Ayra character portrait from the project presentation" src="docs/screenshots/ayra-avatar-presentation.png" width="240">
+
+This is the presentation portrait, not a screenshot of the open chat panel.
+
+</details>
+
+The storefront screenshots are from the *AI-Driven Virtual StoreFront* FYP report. Only selected UI images and the presentation portrait are included here; the original report and slide deck are not published.
+
 ## What the integration does
 
 - Mounts a client-side avatar panel in the Next.js storefront and loads the Three.js renderer on demand.
